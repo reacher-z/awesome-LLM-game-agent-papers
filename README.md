@@ -83,6 +83,7 @@
 - [2025/06] **GuessBench: Sensemaking Multimodal Creativity in the Wild** *arXiv* [[paper](https://arxiv.org/abs/2506.00814)] `#minecraft` `#training` `#vlm`
 - [2025/05] **Don’t Just Follow MLLM Plans: Robust and Efficient Planning for Open-World Agents** *arXiv* [[paper](https://arxiv.org/abs/2505.24157)] `#minecraft` `#planning` `#vlm`
 - [2025/05] **Knowledge Retrieval in LLM Gaming: A Shift from Entity-Centric to Goal-Oriented Graphs** *Knowledge-Based Systems 2025* [[paper](https://arxiv.org/abs/2505.18607)] `#minecraft` `#planning` `#memory`
+- [2025/05] **PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI** *arXiv* [[paper](https://arxiv.org/abs/2505.12707)] `#minecraft`
 - [2025/05] **BeliefNest: A Joint Action Simulator for Embodied Agents with Theory of Mind** *arXiv* [[paper](https://arxiv.org/abs/2505.12321)] `#minecraft`
 - [2025/05] **MindForge: Empowering Embodied Agents with Theory of Mind for Lifelong Cultural Learning** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=u7jtLj46i9)] `#minecraft` `#training`
 - [2025/05] **WALL-E: World Alignment by NeuroSymbolic Learning improves World Model-based LLM Agents** *NeurIPS 2025 poster* [[paper](https://openreview.net/forum?id=DorAT49sxj)] `#minecraft` `#planning` `#world-model` `#prompting`
